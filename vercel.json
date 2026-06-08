@@ -1,5 +1,5 @@
 {
-  "buildCommand": "bun run build:vercel",
+  "buildCommand": "NODE_OPTIONS=--max-old-space-size=4096 bun run build",
   "headers": [
     {
       "source": "/_spa/(.*)",
